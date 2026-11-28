@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: translate-old-tutorial-unity66
+expected_outcome: |
+  Fixed Unity 6.6 code plus an old-to-new table with reasons and versions.

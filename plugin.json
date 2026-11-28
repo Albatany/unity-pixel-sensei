@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "unity-pixel-sensei",
+  "version": "1.0.0",
+  "description": "Version-aware Unity 2D pixel-art tutor and senior-dev coding partner. Teaches like a lecturer, writes lean Unity 6 C#, translates old tutorials, audits outdated APIs (2019.4 to 6.6).",
+  "author": { "name": "Albatany", "url": "https://github.com/Albatany" },
+  "homepage": "https://github.com/Albatany/unity-pixel-sensei",
+  "repository": "https://github.com/Albatany/unity-pixel-sensei",
+  "license": "MIT",
+  "keywords": ["unity", "unity6", "gamedev", "pixel-art", "2d", "csharp", "tutor", "agent-skills"]
+}

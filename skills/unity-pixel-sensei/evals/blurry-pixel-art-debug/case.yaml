@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: blurry-pixel-art-debug
+expected_outcome: |
+  Debug-mode answer: cause, fix, how to avoid; fixes import settings, removes the package in favor of URP's camera, fixes jitter.

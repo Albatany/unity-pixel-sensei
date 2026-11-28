@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: beginner-lesson-indonesian
+expected_outcome: |
+  A short Teach-mode lesson in Bahasa Indonesia for a beginner, Unity 6 APIs, stating the assumed version.
